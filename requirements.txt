@@ -1,0 +1,14 @@
+# AWS integration
+boto3==1.40.29
+
+# Data processing
+pandas==2.3.2
+numpy==2.3.3
+
+# Machine learning / XGBoost risk prediction
+scikit-learn==1.7.2
+xgboost==3.0.5
+joblib==1.5.2
+
+# Local AI policy recommendation
+ollama==0.5.3
